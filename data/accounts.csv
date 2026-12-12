@@ -1,0 +1,3 @@
+account_number,account_type,first_name,last_name,pin_hash,balance,deposit_count
+450045,Checking,Jet,Black,efcbc5d4de3e6107ded23d7efdadc91a$d7babecce8dfb86bf64cfbc40817dc02fa8354f6aafb99d078cb671f8473f030,17828.00,0
+755425,Savings,Jane,Doe,a8316968484eaf62fd55fa34b2159b13$fd3172cab7eeb400e6d77087a05bf69dc6a21e10b675e0e7640e92bfda629e10,250.00,3
