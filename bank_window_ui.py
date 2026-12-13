@@ -15,20 +15,22 @@ class Ui_BankWindow(object):
         BankWindow.resize(460, 640)
         BankWindow.setMinimumSize(QtCore.QSize(460, 640))
         BankWindow.setMaximumSize(QtCore.QSize(460, 640))
-        BankWindow.setStyleSheet("QMainWindow { background-color: #f4f6fa; }\n"
-"QLabel#label_title { color: #1f3b70; }\n"
+        BankWindow.setStyleSheet("QWidget { color: #1f2937; }\n"
+"QMainWindow, QDialog { background-color: #f4f6fa; }\n"
+"QLabel#label_title, QLabel#label_sign_in_heading, QLabel#label_open_heading, QLabel#label_welcome, QLabel#label_balance { color: #1f3b70; }\n"
 "QLabel#label_subtitle, QLabel#label_bank_summary, QLabel#label_account_details, QLabel#label_account_type_hint { color: #5b6476; }\n"
 "QPushButton { background-color: #1f4e9c; color: white; border: none; border-radius: 6px; padding: 6px; font-weight: bold; }\n"
 "QPushButton:hover { background-color: #2a63c4; }\n"
 "QPushButton:pressed { background-color: #173d7a; }\n"
 "QPushButton#button_sign_out, QPushButton#button_back_to_login { background-color: #6b7280; }\n"
 "QPushButton#button_sign_out:hover, QPushButton#button_back_to_login:hover { background-color: #808896; }\n"
-"QLineEdit { border: 1px solid #b8c2d6; border-radius: 4px; padding: 3px 6px; background: white; }\n"
+"QLineEdit { border: 1px solid #b8c2d6; border-radius: 4px; padding: 3px 6px; background: white; color: #111827; selection-background-color: #1f4e9c; selection-color: white; }\n"
 "QLineEdit:focus { border: 1px solid #1f4e9c; }\n"
 "QGroupBox { border: 1px solid #c9d1e2; border-radius: 6px; margin-top: 10px; font-weight: bold; }\n"
-"QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 0 4px; }\n"
+"QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 0 4px; color: #1f3b70; }\n"
 "QRadioButton { font-weight: normal; }\n"
-"QTableWidget { background: white; border: 1px solid #c9d1e2; gridline-color: #e3e7ef; }")
+"QTableWidget { background: white; color: #1f2937; border: 1px solid #c9d1e2; gridline-color: #e3e7ef; }\n"
+"QHeaderView::section { background-color: #e3e8f2; color: #1f2937; font-weight: bold; padding: 4px; border: none; border-right: 1px solid #c9d1e2; border-bottom: 1px solid #c9d1e2; }")
         self.centralwidget = QtWidgets.QWidget(parent=BankWindow)
         self.centralwidget.setObjectName("centralwidget")
         self.label_title = QtWidgets.QLabel(parent=self.centralwidget)
